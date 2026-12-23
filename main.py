@@ -1,7 +1,7 @@
 from pathlib import Path
 
-ENTRY = """[subject] at eye level, morning light, plain backdrop, one blue tile
-one blue tile"""
+ENTRY = """[subject] at eye level, morning side-light, plain backdrop, its shadow across one chipped blue tile
+one chipped blue tile"""
 
 for folder in (Path("/output"), Path("output")):
     try:
